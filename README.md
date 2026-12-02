@@ -1,16 +1,21 @@
-## Hi there 👋
+Hi, I’m Hadhy
 
-<!--
-**hadhy10/hadhy10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electronics and Communication Engineering Student at TKM College of Engineering.
 
-Here are some ideas to get you started:
+Interested in VLSI Design, RTL Design and Embedded Systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently learning Verilog HDL, Digital Design and FPGA Development.
+
+Building projects in Hardware Design, Embedded Systems and AI/ML.
+
+Technical Interests
+
+* VLSI and RTL Design
+* Embedded Systems
+* FPGA Development
+* Digital Electronics
+* Machine Learning
+
+Currently Working On
+
+Verilog and FPGA-based projects.
